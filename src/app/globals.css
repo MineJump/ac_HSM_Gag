@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+/*
+ * TODO: CI-Farben von Academy Consult eintragen (siehe Brand-/Styleguide).
+ * Die Werte unten sind Platzhalter (dunkles Navy + Rot-Akzent), rein zur
+ * strukturellen Absicherung des Kontrasts (WCAG AA) gewaehlt.
+ */
+@theme {
+  --color-ac-navy: #0a2540;
+  --color-ac-navy-dark: #061a2e;
+  --color-ac-accent: #e2001a;
+  --color-ac-accent-dark: #b50015;
+  --color-ac-cream: #f7f5f0;
+
+  --font-sans: var(--font-ac-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-listing: ui-sans-serif, system-ui, -apple-system, Arial, sans-serif;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  overscroll-behavior-y: none;
+}
