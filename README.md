@@ -21,7 +21,6 @@ Alle Stellen, die noch echte Werte brauchen, sind mit `TODO` markiert:
 |---|---|
 | Bewerbungslink | `src/lib/constants.ts` → `BEWERBUNGS_LINK` |
 | Website-Link ("Was wir machen") | `src/lib/constants.ts` → `WEBSITE_LINK` |
-| Impressum-Link | `src/lib/constants.ts` → `IMPRESSUM_LINK` |
 | Produktions-Domain (für OG-Tags) | `src/lib/constants.ts` → `SITE_URL` |
 | CI-Farben (aktuell Platzhalter Navy/Rot) | `src/app/globals.css` → `@theme` Block |
 | CI-Schrift (aktuell Inter als Platzhalter) | `src/app/layout.tsx` |

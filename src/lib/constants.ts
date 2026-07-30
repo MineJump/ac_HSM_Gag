@@ -9,9 +9,6 @@ export const BEWERBUNGS_LINK = "https://academyconsult.de/bewerbung";
 // TODO: echten Link zur Website / "Was wir machen"-Seite eintragen
 export const WEBSITE_LINK = "https://academyconsult.de";
 
-// TODO: echten Impressum-Link eintragen
-export const IMPRESSUM_LINK = "https://academyconsult.de/impressum";
-
 export const SITE_URL = "https://wohnung.academyconsult.de";
 
 export const SITE_TITLE = "Wohnung zu vermieten – Schellingstraße, München";

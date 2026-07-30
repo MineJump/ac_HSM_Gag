@@ -3,11 +3,7 @@
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { useSearchParams } from "next/navigation";
-import {
-  BEWERBUNGS_LINK,
-  WEBSITE_LINK,
-  IMPRESSUM_LINK,
-} from "@/lib/constants";
+import { BEWERBUNGS_LINK, WEBSITE_LINK } from "@/lib/constants";
 import { withTrackingParams } from "@/lib/utm";
 
 type Phase = "listing" | "striking" | "done";
@@ -83,12 +79,7 @@ export function Reveal() {
       <footer className="flex flex-col items-center gap-1 px-5 pb-6 text-center">
         {phase === "done" && (
           <>
-            <a
-              href={IMPRESSUM_LINK}
-              className="text-xs text-ac-cream/70 underline underline-offset-2 hover:text-ac-cream"
-            >
-              Impressum
-            </a>
+            <p className="text-xs text-ac-cream/70">Vorschlag für HSM 26/27</p>
             <p className="text-[11px] text-ac-cream/45">
               Kein echtes Inserat. Keine Daten wurden erhoben.
             </p>
@@ -182,8 +173,7 @@ function RevealMessage({
         500 € in der Schellingstraße.
       </h1>
       <p className="mt-3 text-lg font-medium text-ac-cream/90">
-        Du wolltest es glauben. Verstehen wir. Die Wohnung gibt es nicht —
-        uns schon.
+        Kritisches Denken. Das Einzige, was in München noch bezahlbar ist.
       </p>
       <p className="mt-4 text-sm leading-relaxed text-ac-cream/75">
         Academy Consult ist die studentische Unternehmensberatung von TUM und
