@@ -186,7 +186,8 @@ function RevealMessage({
         500 € in der Schellingstraße.
       </h1>
       <p className="mt-3 text-lg font-medium text-ac-cream/90">
-        Kritisches Denken. Das Einzige, was in München noch bezahlbar ist.
+        Du wolltest es glauben. Verstehen wir. Die Wohnung gibt es nicht —
+        uns schon.
       </p>
       <p className="mt-4 text-sm leading-relaxed text-ac-cream/75">
         Academy Consult ist die studentische Unternehmensberatung von TUM und
