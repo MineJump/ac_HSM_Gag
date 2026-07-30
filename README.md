@@ -22,8 +22,11 @@ Alle Stellen, die noch echte Werte brauchen, sind mit `TODO` markiert:
 | Bewerbungslink | `src/lib/constants.ts` → `BEWERBUNGS_LINK` |
 | Website-Link ("Was wir machen") | `src/lib/constants.ts` → `WEBSITE_LINK` |
 | Produktions-Domain (für OG-Tags) | `src/lib/constants.ts` → `SITE_URL` |
-| CI-Farben (aktuell Platzhalter Navy/Rot) | `src/app/globals.css` → `@theme` Block |
-| CI-Schrift (aktuell Inter als Platzhalter) | `src/app/layout.tsx` |
+
+CI-Farben (`src/app/globals.css`) und Schrift (`src/app/layout.tsx`, Roboto)
+sind bereits von der Live-Website academyconsult.de übernommen (Bordeaux
+`#993333`, Orange-Akzent `#FA8C14`, dunkler Text `#28323C`) – bei Bedarf
+gegen ein offizielles Brand-/Styleguide-PDF abgleichen, falls eines existiert.
 
 ## Lokale Entwicklung
 

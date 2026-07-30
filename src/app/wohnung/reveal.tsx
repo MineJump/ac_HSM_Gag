@@ -48,7 +48,7 @@ export function Reveal() {
   return (
     <main
       className={`flex min-h-dvh flex-col overflow-hidden transition-colors duration-700 ${
-        phase === "done" ? "bg-ac-navy text-ac-cream" : "bg-gray-100 text-gray-900"
+        phase === "done" ? "bg-ac-primary text-ac-cream" : "bg-gray-100 text-gray-900"
       }`}
       aria-live="polite"
       aria-atomic="true"
@@ -86,10 +86,10 @@ export function Reveal() {
       <footer className="flex flex-col items-center gap-1 px-5 pb-6 text-center">
         {phase === "done" && (
           <>
-            <p className="text-xs text-ac-cream/70">
+            <p className="text-xs text-ac-cream/90">
               Vorschlag für HSM 26/27? (Zwinkersmiley)
             </p>
-            <p className="text-[11px] text-ac-cream/45">
+            <p className="text-[11px] text-ac-cream/80">
               Kein echtes Inserat. Keine Daten wurden erhoben.
             </p>
           </>
@@ -189,7 +189,7 @@ function RevealMessage({
         Du wolltest es glauben. Verstehen wir. Die Wohnung gibt es nicht —
         uns schon.
       </p>
-      <p className="mt-4 text-sm leading-relaxed text-ac-cream/75">
+      <p className="mt-4 text-sm leading-relaxed text-ac-cream/80">
         Academy Consult ist die studentische Unternehmensberatung von TUM und
         LMU. Wir prüfen Annahmen, bevor wir sie glauben — in echten Projekten
         für echte Unternehmen.
@@ -199,14 +199,14 @@ function RevealMessage({
         <a
           href={bewerbungsLink}
           onClick={onBewerbenClick}
-          className="rounded-md bg-ac-accent px-5 py-3 text-center font-semibold text-white transition-colors hover:bg-ac-accent-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+          className="rounded-md bg-ac-cream px-5 py-3 text-center font-semibold text-ac-primary transition-colors hover:bg-ac-accent hover:text-ac-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ac-cream"
         >
           Jetzt bewerben
         </a>
         <a
           href={websiteLink}
           onClick={onWebsiteClick}
-          className="rounded-md border border-ac-cream/40 px-5 py-3 text-center font-medium text-ac-cream transition-colors hover:bg-ac-cream/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+          className="rounded-md border border-ac-cream/60 px-5 py-3 text-center font-medium text-ac-cream transition-colors hover:border-ac-accent hover:bg-ac-cream/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ac-cream"
         >
           Was wir machen
         </a>

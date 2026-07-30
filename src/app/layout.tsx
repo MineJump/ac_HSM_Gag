@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Roboto } from "next/font/google";
 import { Analytics } from "@vercel/analytics/react";
 import { SITE_URL } from "@/lib/constants";
 import "./globals.css";
 
-// TODO: Falls Academy Consult eine eigene/lizenzierte CI-Schrift nutzt,
-// hier durch next/font/local ersetzen. Inter ist ein neutraler Platzhalter.
-const acSans = Inter({
+// Roboto ist die tatsaechliche Schrift von academyconsult.de (Theme-CSS).
+const acSans = Roboto({
   subsets: ["latin"],
+  weight: ["400", "500", "700"],
   variable: "--font-ac-sans",
   display: "swap",
 });

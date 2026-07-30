@@ -1,16 +1,16 @@
 @import "tailwindcss";
 
 /*
- * TODO: CI-Farben von Academy Consult eintragen (siehe Brand-/Styleguide).
- * Die Werte unten sind Platzhalter (dunkles Navy + Rot-Akzent), rein zur
- * strukturellen Absicherung des Kontrasts (WCAG AA) gewaehlt.
+ * Echte Academy-Consult-CI-Farben, ausgelesen aus dem live Elementor/Neve-Kit
+ * von academyconsult.de (--e-global-color-primary/accent/text, --nv-primary-
+ * accent/--nv-secondary-accent). Falls es ein separates Brand-/Styleguide-PDF
+ * gibt, dagegen abgleichen - das hier ist der Stand der Live-Website.
  */
 @theme {
-  --color-ac-navy: #0a2540;
-  --color-ac-navy-dark: #061a2e;
-  --color-ac-accent: #e2001a;
-  --color-ac-accent-dark: #b50015;
-  --color-ac-cream: #f7f5f0;
+  --color-ac-primary: #993333; /* Bordeaux - Haupt-Markenfarbe */
+  --color-ac-accent: #fa8c14; /* Orange - Akzent-/Hover-Farbe */
+  --color-ac-ink: #28323c; /* dunkler Fließtext-Ton */
+  --color-ac-cream: #ffffff;
 
   --font-sans: var(--font-ac-sans), ui-sans-serif, system-ui, sans-serif;
   --font-listing: ui-sans-serif, system-ui, -apple-system, Arial, sans-serif;
