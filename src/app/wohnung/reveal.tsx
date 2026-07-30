@@ -79,7 +79,9 @@ export function Reveal() {
       <footer className="flex flex-col items-center gap-1 px-5 pb-6 text-center">
         {phase === "done" && (
           <>
-            <p className="text-xs text-ac-cream/70">Vorschlag für HSM 26/27</p>
+            <p className="text-xs text-ac-cream/70">
+              Vorschlag für HSM 26/27? (Zwinkersmiley)
+            </p>
             <p className="text-[11px] text-ac-cream/45">
               Kein echtes Inserat. Keine Daten wurden erhoben.
             </p>
