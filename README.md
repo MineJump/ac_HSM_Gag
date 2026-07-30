@@ -49,6 +49,15 @@ verlinken auf:
 https://<domain>/wohnung?utm_source=plakat&utm_campaign=wohnung
 ```
 
+## Klick-Tracking
+
+Die beiden CTA-Buttons ("Jetzt bewerben", "Was wir machen") feuern beim Klick
+ein Custom Event über `@vercel/analytics` (`cta_bewerben_click` /
+`cta_website_click`, inkl. utm-Parametern als Properties). Sichtbar im
+Vercel-Dashboard unter Project → Analytics → Events, sobald der Traffic auf
+Produktion läuft (im `next dev`-Modus werden Events nur in der Konsole
+geloggt, nicht ans Dashboard gesendet).
+
 ## Build prüfen
 
 ```bash

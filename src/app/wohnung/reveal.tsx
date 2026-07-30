@@ -3,8 +3,9 @@
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { useSearchParams } from "next/navigation";
+import { track } from "@vercel/analytics";
 import { BEWERBUNGS_LINK, WEBSITE_LINK } from "@/lib/constants";
-import { withTrackingParams } from "@/lib/utm";
+import { getTrackingProps, withTrackingParams } from "@/lib/utm";
 
 type Phase = "listing" | "striking" | "done";
 
@@ -39,6 +40,10 @@ export function Reveal() {
 
   const bewerbungsLink = withTrackingParams(BEWERBUNGS_LINK, searchParams);
   const websiteLink = withTrackingParams(WEBSITE_LINK, searchParams);
+  const trackingProps = getTrackingProps(searchParams);
+
+  const handleBewerbenClick = () => track("cta_bewerben_click", trackingProps);
+  const handleWebsiteClick = () => track("cta_website_click", trackingProps);
 
   return (
     <main
@@ -70,6 +75,8 @@ export function Reveal() {
               <RevealMessage
                 bewerbungsLink={bewerbungsLink}
                 websiteLink={websiteLink}
+                onBewerbenClick={handleBewerbenClick}
+                onWebsiteClick={handleWebsiteClick}
               />
             </motion.div>
           )}
@@ -165,9 +172,13 @@ function ListingCard({ strike }: { strike: boolean }) {
 function RevealMessage({
   bewerbungsLink,
   websiteLink,
+  onBewerbenClick,
+  onWebsiteClick,
 }: {
   bewerbungsLink: string;
   websiteLink: string;
+  onBewerbenClick: () => void;
+  onWebsiteClick: () => void;
 }) {
   return (
     <div>
@@ -186,12 +197,14 @@ function RevealMessage({
       <div className="mt-6 flex flex-col gap-3">
         <a
           href={bewerbungsLink}
+          onClick={onBewerbenClick}
           className="rounded-md bg-ac-accent px-5 py-3 text-center font-semibold text-white transition-colors hover:bg-ac-accent-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
         >
           Jetzt bewerben
         </a>
         <a
           href={websiteLink}
+          onClick={onWebsiteClick}
           className="rounded-md border border-ac-cream/40 px-5 py-3 text-center font-medium text-ac-cream transition-colors hover:bg-ac-cream/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
         >
           Was wir machen

@@ -1,22 +1,22 @@
+const TRACKING_KEYS = [
+  "utm_source",
+  "utm_medium",
+  "utm_campaign",
+  "utm_term",
+  "utm_content",
+];
+
 /**
- * Haengt vorhandene utm_*-Parameter (und ref/gclid u.ae.) aus der aktuellen
- * URL an einen Ziel-Link an, damit Bewerbungen auf den Plakat-QR-Code
- * zurechenbar bleiben.
+ * Haengt vorhandene utm_*-Parameter aus der aktuellen URL an einen
+ * Ziel-Link an, damit Bewerbungen auf den Plakat-QR-Code zurechenbar
+ * bleiben.
  */
 export function withTrackingParams(
   targetUrl: string,
   currentParams: URLSearchParams,
 ): string {
-  const trackingKeys = [
-    "utm_source",
-    "utm_medium",
-    "utm_campaign",
-    "utm_term",
-    "utm_content",
-  ];
-
   const forwarded = new URLSearchParams();
-  for (const key of trackingKeys) {
+  for (const key of TRACKING_KEYS) {
     const value = currentParams.get(key);
     if (value) forwarded.set(key, value);
   }
@@ -26,4 +26,20 @@ export function withTrackingParams(
 
   const separator = targetUrl.includes("?") ? "&" : "?";
   return `${targetUrl}${separator}${forwardedString}`;
+}
+
+/**
+ * Extrahiert die utm_*-Parameter aus der aktuellen URL als flaches
+ * Objekt, z.B. um sie als Properties an @vercel/analytics track() zu
+ * haengen.
+ */
+export function getTrackingProps(
+  currentParams: URLSearchParams,
+): Record<string, string> {
+  const props: Record<string, string> = {};
+  for (const key of TRACKING_KEYS) {
+    const value = currentParams.get(key);
+    if (value) props[key] = value;
+  }
+  return props;
 }
